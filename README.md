@@ -1,10 +1,4 @@
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-orbital.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-orbital-light.svg" />
-  <img src="./assets/header-orbital-light.svg" width="100%" alt="shenzhou / SamChowRock — Small ideas. Working software." />
-</picture>
-</p>
+<img src="./assets/profile-banner.jpg" width="100%" alt="shenzhou wordmark beside a sphere with blue orbital rings" />
 
 ## Hi, I’m shenzhou 👋
 
