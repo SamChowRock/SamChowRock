@@ -24,6 +24,21 @@ I build small, practical tools for problems I run into myself — exploring **AI
 
 <br />
 
+### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img
+    src="./assets/stack-dark.svg"
+    height="34"
+    alt="HTML, CSS, JavaScript, TypeScript, Node.js, React, Vue"
+  />
+</picture>
+
+<br />
+<br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bonsai-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bonsai-light.svg" />
