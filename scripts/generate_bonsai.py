@@ -398,12 +398,6 @@ def render_svg(stats: dict, theme_name: str, updated_str: str) -> str:
     <text x="800" y="242" text-anchor="end" class="v">{stats["peak_day"]}</text>
 
     <text x="568" y="276" class="foot">UPDATED {updated_str} · UTC+8</text>
-
-    <!-- Minimalist vermilion hanko seal (舟) -->
-    <g transform="translate(774, 255)">
-      <rect x="0" y="0" width="26" height="26" rx="3.5" fill="{t["seal_bg"]}" stroke="{t["seal_fg"]}" stroke-width="1.35" />
-      <text x="13" y="18.2" text-anchor="middle" class="seal">舟</text>
-    </g>
     """
 
     body = "\n  ".join(elements)

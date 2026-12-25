@@ -367,11 +367,5 @@
     <text x="800" y="242" text-anchor="end" class="v">25</text>
 
     <text x="568" y="276" class="foot">UPDATED 2026-12-25 · UTC+8</text>
-
-    <!-- Minimalist vermilion hanko seal (舟) -->
-    <g transform="translate(774, 255)">
-      <rect x="0" y="0" width="26" height="26" rx="3.5" fill="none" stroke="#E86A33" stroke-width="1.35" />
-      <text x="13" y="18.2" text-anchor="middle" class="seal">舟</text>
-    </g>
     
 </svg>
