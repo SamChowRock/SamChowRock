@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 72" width="100%" role="img" aria-label="shenzhou — Beijing">
+  <style>
+    .wordmark {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      fill: #F0F6FC;
+    }
+    .coord {
+      font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      fill: #8B949E;
+    }
+    .dot {
+      fill: #E86A33;
+      transform-origin: 134px 39px;
+      animation: breathe 4.2s ease-in-out infinite;
+    }
+    .rule {
+      stroke: #30363D;
+      stroke-width: 1;
+    }
+    .tick {
+      stroke: #484F58;
+      stroke-width: 1;
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+  </style>
+
+  <text x="0" y="42" class="wordmark">shenzhou</text>
+  <circle cx="134" cy="39" r="3.4" class="dot" />
+
+  <text x="840" y="41" text-anchor="end" class="coord">39.9°N 116.4°E · BEIJING</text>
+
+  <line x1="0" y1="62" x2="840" y2="62" class="rule" />
+  <line x1="0" y1="58" x2="0" y2="66" class="tick" />
+  <line x1="840" y1="58" x2="840" y2="66" class="tick" />
+</svg>
