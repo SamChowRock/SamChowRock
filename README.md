@@ -32,7 +32,7 @@ I build small, practical tools for problems I run into myself — exploring **AI
   <img
     src="./assets/stack-dark.svg"
     height="34"
-    alt="HTML, CSS, JavaScript, TypeScript, Node.js, React, Vue"
+    alt="HTML, CSS, JavaScript, TypeScript, Node.js, React, Vue, Codex, Gemini, Antigravity"
   />
 </picture>
 

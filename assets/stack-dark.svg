@@ -1,5 +1,5 @@
 
-  <svg width="385.5" height="48" viewBox="0 0 2056 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+  <svg width="554" height="48" viewBox="0 0 2956 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#E14E1D" rx="60"/><path fill="#fff" d="M48 38L56.6098 134.593H167.32L163.605 176.023L127.959 185.661L92.38 176.037L90.0012 149.435H57.9389L62.5236 200.716L127.951 218.888L193.461 200.716L202.244 102.655H85.8241L82.901 69.9448H205.041H205.139L208 38H48Z"/><path fill="#EBEBEB" d="M128 38H48L56.6098 134.593H128V102.655H85.8241L82.901 69.9448H128V38Z"/><path fill="#EBEBEB" d="M128 185.647L127.959 185.661L92.38 176.037L90.0012 149.435H57.9388L62.5236 200.716L127.951 218.888L128 218.874V185.647Z"/></svg>
@@ -41,5 +41,44 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60"/><path fill="#41B883" d="M182 50H218L128 205.25L38 50H73.55H106.85L128 86L148.7 50H182Z"/><path fill="#41B883" d="M38 50L128 205.25L218 50H182L128 143.15L73.55 50H38Z"/><path fill="#fff" d="M73.55 50L128 143.6L182 50H148.7L128 86L106.85 50H73.55Z"/></svg>
         </g>
         
-  </svg>
   
+        <g transform="translate(2100, 0)">
+          <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256">
+            <rect width="256" height="256" fill="#242938" rx="60"/>
+            <rect x="44" y="56" width="168" height="144" rx="28" stroke="#F0F6FC" stroke-width="14"/>
+            <path d="M84 102L116 128L84 154" stroke="#F0F6FC" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M134 154H172" stroke="#10A37F" stroke-width="15" stroke-linecap="round"/>
+          </svg>
+        </g>
+
+        <g transform="translate(2400, 0)">
+          <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256">
+            <defs>
+              <linearGradient id="gem-dark" x1="40" y1="40" x2="216" y2="216" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4285F4"/>
+                <stop offset="55%" stop-color="#9B72CB"/>
+                <stop offset="100%" stop-color="#D96570"/>
+              </linearGradient>
+            </defs>
+            <rect width="256" height="256" fill="#242938" rx="60"/>
+            <path fill="url(#gem-dark)" d="M128 36C128 95 161 128 220 128C161 128 128 161 128 220C128 161 95 128 36 128C95 128 128 95 128 36Z"/>
+          </svg>
+        </g>
+
+        <g transform="translate(2700, 0)">
+          <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256">
+            <defs>
+              <linearGradient id="agy-dark" x1="48" y1="204" x2="208" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4285F4"/>
+                <stop offset="48%" stop-color="#34A853"/>
+                <stop offset="78%" stop-color="#FBBC05"/>
+                <stop offset="100%" stop-color="#EA4335"/>
+              </linearGradient>
+            </defs>
+            <rect width="256" height="256" fill="#242938" rx="60"/>
+            <path d="M56 198C78 134 102 60 128 60C154 60 178 134 200 198C178 176 154 156 128 156C102 156 78 176 56 198Z" fill="url(#agy-dark)"/>
+            <circle cx="128" cy="116" r="14" fill="#242938"/>
+          </svg>
+        </g>
+
+  </svg>
